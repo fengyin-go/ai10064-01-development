@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 文档摘要生成台</title><link rel="stylesheet" href="./desk.css">
+</head><body><main><header><a href="/document">业务模块</a><h1>AI 文档摘要生成台</h1><p>登记原稿，生成可以交给编辑核验的摘要。</p></header>
+<output id="status" aria-live="polite"></output><section>
+<h2>编辑原稿</h2><form id="form">
+<label>原文编号<input id="code" required maxlength="80"></label><label>文档标题<input id="title" required></label>
+<label>正文<textarea id="message" required minlength="10" maxlength="50000"></textarea></label>
+<label>生成方式<select id="method"><option value="extractive">抽取式</option><option value="hybrid">混合式</option><option value="abstractive">生成式</option></select></label>
+<button>保存并生成摘要</button></form></section>
+<section id="result" hidden><h2>送核稿</h2><p id="summary"></p><small id="quality"></small></section>
+<section><h2>文档库</h2><div id="items"></div></section>
+</main><script type="module" src="./main.js"></script></body></html>
